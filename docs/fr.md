@@ -129,5 +129,4 @@ UTF-8, en Latin-1 (ISO-8859-1) ou mélangées sont lues.
   des valeurs et des messages sont portés en JavaScript.
 - Voir `THIRD_PARTY_NOTICES.md`.
 
-ÖkoFEN et Pellematic sont des marques d'ÖkoFEN ; ce projet est sans lien avec
-ÖkoFEN.
+ÖkoFEN et son logo, ainsi que Pellematic, sont des marques d'ÖkoFEN Forschungs- und Entwicklungs Ges.m.b.H. Cette intégration est non officielle, sans lien avec ÖkoFEN Forschungs- und Entwicklungs Ges.m.b.H. ni approuvée par ÖkoFEN Forschungs- und Entwicklungs Ges.m.b.H.

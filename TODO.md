@@ -95,6 +95,8 @@ is the safe order.
 
 ## Decisions
 
+- Logo/trademark (2026-12-08): official logo from the header of https://www.oekofen.com/en-gb/pellet-heating/ (logo-oekofen-mobile.svg); no logo rule on /en-gb/press/ (photo credit only); ÖkoFEN Forschungs- und Entwicklungs Ges.m.b.H. read in https://www.oekofen.com/en-gb/imprint/. Existing Pellematic mention kept in the notice.
+
 - **Not a duplicate** (lot 8, wave 2): reserved by Louis in post 275 of the
   forum thread 10385 on 2026-10-18; the reservation checks are the main
   session's.

@@ -121,5 +121,4 @@ models); the **Firmware** field forces one or the other. UTF-8, Latin-1
   reading of the values and of the messages are ported to JavaScript.
 - See `THIRD_PARTY_NOTICES.md`.
 
-ÖkoFEN and Pellematic are trademarks of ÖkoFEN; this project is not
-affiliated with ÖkoFEN.
+ÖkoFEN and its logo, and Pellematic, are trademarks of ÖkoFEN Forschungs- und Entwicklungs Ges.m.b.H. This integration is unofficial and is not affiliated with, endorsed or sponsored by ÖkoFEN Forschungs- und Entwicklungs Ges.m.b.H.

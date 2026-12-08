@@ -33,3 +33,7 @@ code is copied as is.
 - Licence: Apache License 2.0, whose full text is the `LICENSE` file shipped
   with this integration (and copied into its Docker image). The project ships
   no `NOTICE` file.
+
+## Trademarks
+
+ÖkoFEN and its logo, and Pellematic, are trademarks of ÖkoFEN Forschungs- und Entwicklungs Ges.m.b.H. This integration is unofficial and is not affiliated with, endorsed or sponsored by ÖkoFEN Forschungs- und Entwicklungs Ges.m.b.H.

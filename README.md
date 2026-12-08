@@ -106,5 +106,4 @@ the multi-arch image to GHCR and publishes the GitHub Release. The
 
 Apache-2.0 (see [LICENSE](LICENSE)); the ported logic is Apache-2.0
 (oekofen-pellematic-compact), see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
-ÖkoFEN and Pellematic are trademarks of ÖkoFEN; this project is not
-affiliated with ÖkoFEN.
+ÖkoFEN and its logo, and Pellematic, are trademarks of ÖkoFEN Forschungs- und Entwicklungs Ges.m.b.H. This integration is unofficial and is not affiliated with, endorsed or sponsored by ÖkoFEN Forschungs- und Entwicklungs Ges.m.b.H.
